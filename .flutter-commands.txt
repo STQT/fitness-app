@@ -1,0 +1,48 @@
+╔═══════════════════════════════════════════════════════════════╗
+║           FLUTTER FITNESS - БЫСТРЫЕ КОМАНДЫ                   ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📍 ПЕРЕХОД В ПРОЕКТ:
+   cd /Users/macbookpro/roza/fitness
+
+🚀 ЗАПУСК ПРИЛОЖЕНИЯ:
+   flutter run -d chrome          # Запуск в Chrome
+   flutter run -d macos           # Запуск на macOS
+   flutter devices                # Список доступных устройств
+
+🔧 РАЗРАБОТКА:
+   flutter pub get                # Установить зависимости
+   flutter pub upgrade            # Обновить зависимости
+   flutter pub outdated           # Показать устаревшие пакеты
+   flutter analyze                # Анализ кода
+   flutter test                   # Запустить тесты
+   flutter clean                  # Очистить кэш сборки
+
+📦 СБОРКА:
+   flutter build web              # Сборка для Web
+   flutter build apk              # Сборка для Android
+   flutter build ios              # Сборка для iOS
+   flutter build macos            # Сборка для macOS
+
+🔍 ДИАГНОСТИКА:
+   flutter doctor                 # Проверка настройки
+   flutter doctor -v              # Детальная проверка
+   flutter --version              # Версия Flutter
+
+🎨 HOT RELOAD:
+   r                              # Hot reload (в запущенном приложении)
+   R                              # Hot restart
+   q                              # Выход
+
+📚 ДОКУМЕНТАЦИЯ:
+   README.md                      # Основная документация
+   SETUP.md                       # Инструкция по установке Flutter
+   INSTALLATION_STATUS.md         # Текущий статус установки
+   QUICK_START_PLATFORMS.md       # Быстрая настройка iOS/Android
+   PLATFORM_SETUP.md              # Детальное руководство платформ
+
+═══════════════════════════════════════════════════════════════
+Версия Flutter: 3.27.1 | Dart: 3.6.0
+Дата установки: 29 декабря 2025
+═══════════════════════════════════════════════════════════════
+
